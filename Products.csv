@@ -1,0 +1,41 @@
+product_id,product_name,category,cost_price,selling_price
+P001,Product_1,Clothing,8,11.6
+P002,Product_2,Home Goods,29,41.76
+P003,Product_3,Grocery,18,26.64
+P004,Product_4,Home Goods,13,17.42
+P005,Product_5,Home Goods,30,36
+P006,Product_6,Electronics,6,8.64
+P007,Product_7,Grocery,24,30.24
+P008,Product_8,Grocery,32,40.96
+P009,Product_9,Grocery,11,15.73
+P010,Product_10,Home Goods,48,57.6
+P011,Product_11,Clothing,12,15.24
+P012,Product_12,Grocery,39,55.77
+P013,Product_13,Home Goods,18,23.4
+P014,Product_14,Electronics,21,28.56
+P015,Product_15,Clothing,40,50.8
+P016,Product_16,Electronics,44,67.76
+P017,Product_17,Clothing,8,12.32
+P018,Product_18,Home Goods,6,9.12
+P019,Product_19,Beauty,10,12.4
+P020,Product_20,Clothing,46,72.68
+P021,Product_21,Electronics,8,11.76
+P022,Product_22,Home Goods,33,41.58
+P023,Product_23,Clothing,22,28.16
+P024,Product_24,Beauty,30,38.1
+P025,Product_25,Beauty,48,62.88
+P026,Product_26,Grocery,38,58.14
+P027,Product_27,Grocery,14,21.28
+P028,Product_28,Electronics,40,56.8
+P029,Product_29,Clothing,18,25.74
+P030,Product_30,Clothing,35,54.6
+P031,Product_31,Grocery,19,29.26
+P032,Product_32,Clothing,12,19.08
+P033,Product_33,Clothing,18,25.38
+P034,Product_34,Beauty,27,39.42
+P035,Product_35,Grocery,44,67.76
+P036,Product_36,Home Goods,25,30
+P037,Product_37,Grocery,20,30.8
+P038,Product_38,Home Goods,49,76.44
+P039,Product_39,Beauty,22,29.26
+P040,Product_40,Electronics,28,34.16
